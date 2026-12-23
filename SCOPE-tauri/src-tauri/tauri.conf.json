@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SCOPE",
+  "version": "1.0.4",
+  "identifier": "id.scope.rab",
+  "build": {
+    "frontendDist": "../app"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "SCOPE - Simple Construction Pricing & Estimation",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 1000,
+        "minHeight": 640,
+        "resizable": true,
+        "maximized": true
+      }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "publisher": "Nugraha Pierre Anabrang",
+    "copyright": "Nugraha Pierre Anabrang",
+    "shortDescription": "Simple Construction Pricing & Estimation",
+    "longDescription": "Aplikasi estimasi biaya konstruksi (RAB) berbasis analisa harga satuan (AHS).",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": { "type": "embedBootstrapper" }
+    }
+  }
+}
